@@ -1,0 +1,8 @@
+Pour chaque question, identifiez les fichiers que vous aviez modifié, renseignez le ou les numéro(s) de lignes à changer dans les fichiers et écrire la ou les lignes correctes.
+===============================================================================================================================================================================
+1)Quel(les) ligne(s) de quel(s) fichier(s) doit-on changer pour arriver à afficher la page d'accueil de l'application (il s'agit de la page de login). Ecrivez les modifications à faire.
+2) Les styles ne s'affichent pas. Corrigez.
+3) Quels sont les codes de fichiers à changer pour qu'on arrive à nous connecter avec admin/admin123 ?
+4) Page "liste des étudiants" ne marche pas. Corrigez
+5) Quand je change de langue et que je me déconnecte, je ne retrouve pas la langue que j'ai sélectionnée à la prochaine connexion. Corrigez
+6) Corrigez la fonctionnalité "Ajout nouvel étudiant".
